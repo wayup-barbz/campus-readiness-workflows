@@ -1,13 +1,19 @@
 name: Prepare team readiness
-on: workflow_dispatch
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
 jobs:
   library:
     uses: ./.github/workflows/shared-readiness.yml
     with:
       team: Library
-      task: Confirm the public printer has paper.
+      check: Confirm the public printer has paper.
+
   equipment:
-      uses: ./.github/workflows/shared-readiness.yml
-      with:
-        team: Equipment Desk
-        task: Confirm the projector is charged
+    uses: ./.github/workflows/shared-readiness.yml
+    with:
+      team: Equipment Desk
+      check: Confirm the projector is charged.
