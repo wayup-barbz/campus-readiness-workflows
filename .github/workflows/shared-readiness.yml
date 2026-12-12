@@ -20,3 +20,8 @@ jobs:
           CHECK: ${{ inputs.check }}
         run: |
           printf '## %s\n- [ ] %s\n' "$TEAM" "$CHECK" >> "$GITHUB_STEP_SUMMARY"
+               run: |
+          echo "## $TEAM" >> "$GITHUB_STEP_SUMMARY"
+          echo "- [ ] $TASK" >> "GITHUB_STEP_SUMMARY"
+          echo "-[ ] Record the result in the team log." >> "$GITHUB_STEP_SUMMARY"
+          
