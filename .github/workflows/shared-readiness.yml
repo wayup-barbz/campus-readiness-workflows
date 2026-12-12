@@ -1,0 +1,20 @@
+name: Shared readiness checklist
+on:
+  workflow_call:
+    inputs:
+      team:
+        type: string
+        required: true
+      task:
+        type: string
+        required: true
+jobs:
+  checklist:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TEAM: ${{ inputs.team }}
+          TASK: ${{ inputs.task }}
+        run: |
+          echo "## $TEAM" >> "$GITHUB_STEP_SUMMARY"
+          echo "- [ ] $TASK" >> "$GITHUB_STEP_SUMMARY"
