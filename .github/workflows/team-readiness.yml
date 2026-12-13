@@ -10,8 +10,7 @@ jobs:
     uses: ./.github/workflows/shared-readiness.yml
     with:
       team: Library
-      check: Print one test page and confirm it is readable.
-
+      check: Print a test page and confirm the text is clear.
   equipment:
     uses: ./.github/workflows/shared-readiness.yml
     with:
