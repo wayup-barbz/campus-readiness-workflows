@@ -10,7 +10,7 @@ jobs:
     uses: ./.github/workflows/shared-readiness.yml
     with:
       team: Library
-      check: Confirm the public printer has paper.
+      check: Print one test page and confirm it is readable.
 
   equipment:
     uses: ./.github/workflows/shared-readiness.yml
